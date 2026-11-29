@@ -1,6 +1,6 @@
 {% extends "base.njk" %}
 
-{% block title %}{{ title }} - Islabre's Personal Website{% endblock %}
+{% block title %}{{ title | safe }} - Islabre's Personal Website{% endblock %}
 {% block og_type %}website{% endblock %}
 
 {% block main %}
